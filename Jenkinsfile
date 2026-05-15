@@ -22,7 +22,7 @@ pipeline {
       }
     }
 
-    stage('Run Simple App from Github') {
+    stage('Run Simple App from Github pacosssssssss') {
       steps {
         container('node') {
           sh '''
